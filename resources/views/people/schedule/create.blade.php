@@ -3,7 +3,6 @@
 @section('title', Auth::user()->name)
 
 @section('content')
-
     <div class="container mb-3">
         <div class="row">
 
